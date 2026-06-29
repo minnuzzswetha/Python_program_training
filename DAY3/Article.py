@@ -1,0 +1,8 @@
+s=input()
+s=s.replace("an","")
+s=s.replace("a","")
+s=s.replace("the","")
+s=s.replace("An","")
+s=s.replace("A","")
+s=s.replace("The","")
+print(s)
